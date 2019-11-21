@@ -10,3 +10,12 @@ Example:
 
 `curl -u admin:bwGnD-tSTPS-mJM7j-6WBFD-M9WxS -d '{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}' -X POST -H "Content-Type: application/json" http://***server***/nextcloud/apps/analytics/api/1.0/adddata/10
 `
+
+***
+
+### Error Codes
+
+* UNKNOWN = 9001
+* MISSING_PARAM = 9002
+* NOT_FOUND = 9003
+* NOT_ALLOWED = 9004
