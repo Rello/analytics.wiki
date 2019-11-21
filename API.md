@@ -1,0 +1,12 @@
+Analytics features an REST API to update data from external.
+**This only applies to reports of type "Internal Database"**
+
+1. create an application password for the api connection
+2. use the endpoint nextcloud/apps/analytics/api/1.0/adddata/{datasetId}
+3. use the POST method
+4. provide the parameters "dimension1", "dimension2", "dimension3"
+
+Example:
+
+`curl -u admin:bwGnD-tSTPS-mJM7j-6WBFD-M9WxS -d '{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}' -X POST -H "Content-Type: application/json" http://***server***/nextcloud/apps/analytics/api/1.0/adddata/10
+`
