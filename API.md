@@ -6,9 +6,20 @@ Analytics features an REST API to update data from external.
 3. use the POST method
 4. provide the parameters "dimension1", "dimension2", "dimension3"
 
-Example:
+Example CURL:
 
 `curl -u admin:bwGnD-tSTPS-mJM7j-6WBFD-M9WxS -d '{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}' -X POST -H "Content-Type: application/json" http://***server***/nextcloud/apps/analytics/api/1.0/adddata/10
+`
+
+Example python:
+`
+user = 'xxx'
+passw = 'xxx'
+headers = {'Content-Type': 'application/json'}
+url = 'http://xxx/nextcloud/apps/analytics/api/1.0/adddata/' + '20'
+now = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+payload = {'dimension1': sensor, 'dimension2': now, 'dimension3': value}
+r = requests.post(url, json=payload, headers=headers, auth=(user, passw))
 `
 
 ***
