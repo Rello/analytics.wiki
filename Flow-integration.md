@@ -10,7 +10,7 @@ Nextcloud Flow (as of NC18) can be used as a file monitor and upload data into a
 * test with a manual file-import first (Analytics -> Report -> Settings -> Data -> Import -> From file)
 * Flow does not post error messages
 
-## Setup
+## Usage
 * Settings -> Personal -> Flow
 * Add to Analytics -> Add new flow -> set conditions -> select existing report
 
