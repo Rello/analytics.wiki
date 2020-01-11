@@ -18,6 +18,7 @@ With the Regex html datasource, you can extract data from external web pages
 3. maintain parameters
 4. testrun until the required parameters arrive
 
+![](https://github.com/Rello/analytics/blob/master/screenshots/datasource%20regex.png?raw=true)
 ### Example
 Grab the sales rank of a book from amazon<br>
 This will extract the number from the section "_Nr. 1 in Vietnamesisch lernen (Bücher)_"
