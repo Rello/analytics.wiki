@@ -1,11 +1,12 @@
 ### [Home](https://github.com/Rello/analytics/wiki)
 ### Datasources
 - [Website grabber](https://github.com/Rello/analytics/wiki/Datasource:-website-grabber) 
-- b
+- Github
+- [API](https://github.com/Rello/analytics/wiki/API)
 
 Interfaces
-- a 
-- b
+- [Flow integration](https://github.com/Rello/analytics/wiki/Flow-integration) 
+- [Thresholds](https://github.com/Rello/analytics/wiki/Thresholds)
 
 User docu
 - a 
