@@ -7,7 +7,9 @@
 ### Integration
 - [Flow integration](https://github.com/Rello/analytics/wiki/Flow-integration) 
 - [Thresholds](https://github.com/Rello/analytics/wiki/Thresholds)
+- [Scheduled dataloads](https://github.com/Rello/analytics/wiki/Scheduled-dataloads)
 
-### User docu
+### User documentation
+- Basic configuration
+- Advanced configuration
 - [EasyPrivacy Blocklist](https://github.com/Rello/analytics/wiki/EasyPrivacy-Blocklist) 
-- b
