@@ -1,4 +1,4 @@
 Welcome to the analytics wiki!
 
 
-[API Description](https://github.com/Rello/analytics/wiki/API)
+please use the navigation sidebar to select the topic
