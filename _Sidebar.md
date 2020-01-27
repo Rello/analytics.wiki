@@ -10,6 +10,6 @@
 - [Scheduled dataloads](https://github.com/Rello/analytics/wiki/Scheduled-dataloads)
 
 ### User documentation
-- Basic configuration
+- [Basic settings](https://github.com/Rello/analytics/wiki/Basic-settings)
 - [Advanced configuration](https://github.com/Rello/analytics/wiki/Advanced-configuration)
 - [EasyPrivacy Blocklist](https://github.com/Rello/analytics/wiki/EasyPrivacy-Blocklist) 
