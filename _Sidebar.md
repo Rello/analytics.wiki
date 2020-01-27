@@ -11,5 +11,5 @@
 
 ### User documentation
 - Basic configuration
-- Advanced configuration
+- [Advanced configuration](https://github.com/Rello/analytics/wiki/Advanced-configuration)
 - [EasyPrivacy Blocklist](https://github.com/Rello/analytics/wiki/EasyPrivacy-Blocklist) 
