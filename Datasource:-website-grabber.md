@@ -1,10 +1,10 @@
 With the Regex html datasource, you can extract data from external web pages
 
 ## Usecase
-- grab wether data
+- grab weather data
 - grab data from Amazon (see example)
 
-## Condisions
+## Conditions
 - the website can not use any kind of login or browser detection logic
 - the regex is using `preg_match_all` in php
 - the pattern must be prototyped externally. DA can only execute the given content
