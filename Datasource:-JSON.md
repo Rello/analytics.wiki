@@ -22,9 +22,9 @@ With the JSON datasource, you can extract data from an external JSON service
 Monitor the Nextcloud instance via its internal API
 - monitoring app needs to be enabled
 - access token needs to be created
-- URL: http://server/nextcloud/ocs/v2.php/apps/serverinfo/api/v1/info?format=json
-- Auth: user:token
-- Path: ocs/data/nextcloud/storage
-- Timestamp true
+- URL: `http://server/nextcloud/ocs/v2.php/apps/serverinfo/api/v1/info?format=json`
+- Auth: `user:token` (from settings->security)
+- Path: `ocs/data/nextcloud/storage` (or/and `ocs/data/nextcloud/shares` in a second dataload)
+- Timestamp `true`
 
 ![Screenshot 2020-02-04 at 21 30 39](https://user-images.githubusercontent.com/13385119/73784357-998bda00-4795-11ea-8680-7ab337cc5b61.png)
