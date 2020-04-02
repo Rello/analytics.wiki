@@ -10,6 +10,9 @@
 - [Thresholds](https://github.com/Rello/analytics/wiki/Thresholds)
 - [Scheduled dataloads](https://github.com/Rello/analytics/wiki/Scheduled-dataloads)
 
+### Reporting
+- [Advanced chart options](https://github.com/Rello/analytics/wiki/Advanced-chart-options) 
+ 
 ### User documentation
 - [Basic settings](https://github.com/Rello/analytics/wiki/Basic-settings)
 - [Advanced configuration](https://github.com/Rello/analytics/wiki/Advanced-configuration)
