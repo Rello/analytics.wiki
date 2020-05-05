@@ -12,6 +12,7 @@
 
 ### Reporting
 - [Advanced chart options](https://github.com/Rello/analytics/wiki/Advanced-chart-options) 
+- [Filter and drilldown](https://github.com/Rello/analytics/wiki/Filter-and-drilldown)
  
 ### User documentation
 - [Basic settings](https://github.com/Rello/analytics/wiki/Basic-settings)
