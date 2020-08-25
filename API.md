@@ -25,8 +25,10 @@ endpoint:
 * `/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}`
 
 data format:
+* `[{"dimension1": "x", "dimension2": "y", "value": "1,1"},{...}]`
+* or
 * `[{"..": "x", "..": "y", "..": "1,1"},{...}]`
-* parameters have to be named like set up in the dataset definition with there display names (e.g. 'Column 1', 'Average Value")
+* parameters can be named like set up in the dataset definition (e.g. 'Column 1', 'Average Value")
 
 ## remove data
 Remove existing data from a dataset
