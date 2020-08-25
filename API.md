@@ -5,8 +5,29 @@ Analytics features a REST API to update data from external applications.
 1. create an application password for the api connection in user->setting->security
 2. use the endpoint .../nextcloud/apps/analytics/api/1.0/adddata/{datasetId}
 3. use the POST method
-4. provide the parameters "dimension1", "dimension2", "dimension3"
+4. provide the parameters
 
+# V1.0
+## add data
+/nextcloud/apps/analytics/api/1.0/adddata/{datasetId}
+
+required parameters: 
+* "dimension1"
+* "dimension2"
+* "dimension3"
+
+
+# V2.0
+## add data
+/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}
+
+required parameters: 
+* parameters have to be named like set up in the dataset definition with there display names (e.g. 'Column 1', 'Average Value")
+
+## remove data
+
+
+***
 Example CURL:
 
 `curl -u user:password -d '{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}' -X POST -H "Content-Type: application/json" http://***/nextcloud/apps/analytics/api/1.0/adddata/10
