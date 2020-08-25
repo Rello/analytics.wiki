@@ -9,22 +9,33 @@ Analytics features a REST API to update data from external applications.
 
 # V1.0
 ## add data
-/nextcloud/apps/analytics/api/1.0/adddata/{datasetId}
+Add one data record to a dataset
 
-required parameters: 
-* "dimension1"
-* "dimension2"
-* "dimension3"
+endpoint:
+* `/nextcloud/apps/analytics/api/1.0/adddata/{datasetId}`
 
+data format:
+* `{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}`
 
 # V2.0
 ## add data
-/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}
+Add one or many data records. All records need to be surrounded in [] - **this is different to V1.0**
 
-required parameters: 
+endpoint:
+* `/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}`
+
+data format:
+* `[{"..": "x", "..": "y", "..": "1,1"},{...}]`
 * parameters have to be named like set up in the dataset definition with there display names (e.g. 'Column 1', 'Average Value")
 
 ## remove data
+Remove existing data from a dataset
+
+endpoint:
+* ...
+
+data format:
+* ...
 
 
 ***
