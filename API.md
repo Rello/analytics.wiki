@@ -1,15 +1,16 @@
-Analytics features a REST API to update data from external applications.
-
-**This only applies to reports of type "Internal Database"**
-
+The REST API only applies to reports of type "Internal Database".
 1. create an application password for the api connection in user->setting->security
 2. use the POST method
+
+***
 
 * V1.0
     * [addData](https://github.com/Rello/analytics/wiki/API#add-data)
 * V2.0
-    * [addData](https://github.com/Rello/analytics/wiki/API#add-data)
+    * [addData](https://github.com/Rello/analytics/wiki/API#adddata)
     * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
+
+***
 
 # V1.0
 ## add data
@@ -47,7 +48,7 @@ data format:
 ***
 Example CURL:
 
-`curl -u user:password -d '{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}' -X POST -H "Content-Type: application/json" http://***/nextcloud/apps/analytics/api/1.0/adddata/10
+`curl -u user:password -d '{"data":[{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}]}' -X POST -H "Content-Type: application/json" http://***/nextcloud/apps/analytics/api/2.0/adddata/10
 `
 
 Example python:
