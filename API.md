@@ -5,7 +5,11 @@ Analytics features a REST API to update data from external applications.
 1. create an application password for the api connection in user->setting->security
 2. use the POST method
 
-
+* V1.0
+    * [addData](https://github.com/Rello/analytics/wiki/API#add-data)
+* V2.0
+    * [addData](https://github.com/Rello/analytics/wiki/API#add-data)
+    * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
 
 # V1.0
 ## add data
@@ -18,7 +22,7 @@ data format:
 * `{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}`
 
 # V2.0
-## add data
+## addData
 Add one or many data records. All records need to be provided in a data array [] - **this is different to V1.0**
 
 endpoint:
@@ -30,7 +34,7 @@ data format:
 * `{"data":[{"..": "x", "..": "y", "..": "1,1"},{...}]}`
 * parameters can be named like set up in the dataset definition (e.g. 'Column 1', 'Average Value")
 
-## remove data
+## removeData
 Remove existing data from a dataset
 
 endpoint:
