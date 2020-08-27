@@ -41,21 +41,31 @@ Format
             "Column 1": "x", 
             "Free Text": "y",
             "Percentage": "12"
-        },
+        }
     ]
 }</code></pre>
 * parameters can be named by the technical identifiers ('dimension1', 'dimension2', 'value')
 * parameters can be named like in the dataset definition (e.g. 'Column 1')
 
 ## removeData
-Remove existing data from a dataset
+Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
 
 Endpoint
-* ...
+* `/nextcloud/apps/analytics/api/2.0/deletedata/{datasetId}`
 
 Format
-* ...
-
+<pre><code>{
+    "delete":[
+        {
+            "dimension1": "x", 
+            "dimension2": "y"
+        },
+        {
+            "dimension1": "a*", 
+            "dimension2": "*"
+        }
+    ]
+}</code></pre>
 
 ***
 Example CURL:
