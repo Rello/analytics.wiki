@@ -16,32 +16,44 @@ The REST API only applies to reports of type "Internal Database".
 ## add data
 Add one data record to a dataset
 
-endpoint:
+Endpoint
 * `/nextcloud/apps/analytics/api/1.0/adddata/{datasetId}`
 
-data format:
+Format
 * `{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}`
 
 # V2.0
 ## addData
 Add one or many data records. All records need to be provided in a data array [] - **this is different to V1.0**
 
-endpoint:
+Endpoint
 * `/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}`
 
-data format:
-* `{"data":[{"dimension1": "x", "dimension2": "y", "value": "1,1"},{...}]}`
-* or
-* `{"data":[{"..": "x", "..": "y", "..": "1,1"},{...}]}`
-* parameters can be named like set up in the dataset definition (e.g. 'Column 1', 'Average Value")
+Format
+<pre><code>{
+    "data":[
+        {
+            "dimension1": "x", 
+            "dimension2": "y",
+            "value": "1,1"
+        },
+        {
+            "Column 1": "x", 
+            "Free Text": "y",
+            "Percentage": "12"
+        },
+    ]
+}</code></pre>
+* parameters can be named by the technical identifiers ('dimension1', 'dimension2', 'value')
+* parameters can be named like in the dataset definition (e.g. 'Column 1')
 
 ## removeData
 Remove existing data from a dataset
 
-endpoint:
+Endpoint
 * ...
 
-data format:
+Format
 * ...
 
 
@@ -58,7 +70,7 @@ passw = 'password'
 headers = {'Content-Type': 'application/json'}
 url = 'http://xxx/nextcloud/apps/analytics/api/1.0/adddata/' + '20'
 now = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-payload = {'dimension1': sensor, 'dimension2': now, 'dimension3': value}
+payload = {"data":[{'dimension1': sensor, 'dimension2': now, 'dimension3': value}]}
 r = requests.post(url, json=payload, headers=headers, auth=(user, passw))
 `
 
