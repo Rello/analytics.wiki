@@ -61,8 +61,8 @@ Format
             "dimension2": "y"
         },
         {
-            "dimension1": "a*", 
-            "dimension2": "*"
+            "Column 1": "a*", 
+            "Free Text": "*"
         }
     ]
 }</code></pre>
