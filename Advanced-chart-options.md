@@ -9,5 +9,6 @@ https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 
 ### Examples from user questions:
 
-* change the x-axis to write months and not days `{"scales": {"xAxes": [{"time": {"unit" : "month"}}]}}`
-* Input data just has day/month like "12.03" and missing year `{"scales": {"xAxes": [{"time": {"format" : "DD.MM"}}]}}`
+* change the x-axis to write months and not days <br>`{"scales": {"xAxes": [{"time": {"unit" : "month"}}]}}`
+
+* Input data just has day/month like "12.03" and missing year <br>`{"scales": {"xAxes": [{"time": {"format" : "DD.MM"}}]}}`
