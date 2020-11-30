@@ -7,5 +7,7 @@ Advanced chart options can be entered in the report definition below the chart t
 The format needs to match the chartjs api. e.g.:
 https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 
-The example value for the issue mentioned above - fixing the scale to day would be:
-`{"scales": {"xAxes": [{"time": {"unit" : "day"}}]}}`
+### Examples from user questions:
+
+* change the x-axis to write months and not days `{"scales": {"xAxes": [{"time": {"unit" : "month"}}]}}`
+* Input data just has day/month like "12.03" and missing year `{"scales": {"xAxes": [{"time": {"format" : "DD.MM"}}]}}`
