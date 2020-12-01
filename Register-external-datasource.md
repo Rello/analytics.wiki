@@ -1,0 +1,42 @@
+External applications can register their own datasource via an event listener.
+
+The app must register `DatasourceEvent` and implement `IDatasource` to deliver the data.
+
+### /lib/AppInfo/Application.php
+```
+use OCA\Analytics\Datasource\DatasourceEvent;
+...
+
+public function register(IRegistrationContext $context): void
+{
+    $context->registerEventListener(DatasourceEvent::class, Listener::class);
+}
+```
+
+### /lib/Listener/Listener.php
+```
+<?php
+declare(strict_types=1);
+
+namespace OCA\xxx\Listener;
+
+use OCA\xxx\Datasource\Data;
+use OCA\Analytics\Datasource\DatasourceEvent;
+use OCP\EventDispatcher\Event;
+use OCP\EventDispatcher\IEventListener;
+
+class Listener implements IEventListener {
+    public function handle(Event $event): void {
+        if (!($event instanceof DatasourceEvent)) {
+            // Unrelated
+            return;
+        }
+        $event->registerDatasource(Data::class);
+    }
+}
+```
+
+### /lib/Datasource/Date.php
+must implement [IDatasource](https://github.com/Rello/analytics/blob/master/lib/Datasource/IDatasource.php);
+
+[Example](https://github.com/Rello/analytics/blob/master/lib/Datasource/Github.php)
