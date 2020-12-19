@@ -1,5 +1,8 @@
 For reports based on stored data (type "internal database"), the data can be filtered and the drilldown changed.
-![Screenshot 2020-07-08 at 23 21 06](https://user-images.githubusercontent.com/13385119/86971658-da878080-c171-11ea-9153-d558535256ed.png)
+
+![Bildschirmfoto 2020-12-19 um 20 26 10](https://user-images.githubusercontent.com/13385119/102697743-70066080-4238-11eb-81db-83e8c841c2ac.png)
+
+Changes are **not** persisted to the report until the save button is pressed.
 
 ## Filter
 * any column besides the key figure can be selected
@@ -9,14 +12,25 @@ For reports based on stored data (type "internal database"), the data can be fil
 
 > ![Filter](https://user-images.githubusercontent.com/13385119/86971738-f7bc4f00-c171-11ea-8a02-f1b740d4970d.png)
 
+## Drilldown
+* the display of a column can be deactivated
+* the key figures are aggregated/summed, when a column is removed
+
+> ![Drilldown](https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png)
+
 ## Display options
 * select if a data series should be connected to the primary or secondary axis
 * change the chart type of individual data series
 
 > ![Options](https://user-images.githubusercontent.com/13385119/86971751-fe4ac680-c171-11ea-948e-5dba93bb7f77.png)
 
-## Drilldown
-* the display of a column can be deactivated
-* the key figures are aggregated/summed, when a column is removed
+## Permissions for shared reports
+> ![Bildschirmfoto 2020-12-19 um 20 20 22](https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png)
 
-> ![Drilldown](https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png)
+Permission given:
+- When opening the report, the saved filter status from the report owner will be set
+- the user can change the filter and navigate within the report
+- the settings are not saved. the report is back to initial when re-opened
+
+Permission not given:
+- the user will only see the navigational state which was set by the report owner
