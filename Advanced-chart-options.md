@@ -12,3 +12,5 @@ https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 * change the x-axis to write months and not days <br>`{"scales": {"xAxes": [{"time": {"unit" : "month"}}]}}`
 
 * Input data just has day/month like "12.03" and missing year <br>`{"scales": {"xAxes": [{"time": {"format" : "DD.MM"}}]}}`
+
+* Input data is based on unix timestamp <br>`{"scales": {"xAxes": [{"time": {"format" : "X"}}]}}`
