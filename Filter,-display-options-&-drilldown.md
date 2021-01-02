@@ -1,8 +1,11 @@
 For reports based on stored data (type "internal database"), the data can be filtered and the drilldown changed.
 
-![Bildschirmfoto 2020-12-19 um 20 26 10](https://user-images.githubusercontent.com/13385119/102697743-70066080-4238-11eb-81db-83e8c841c2ac.png)
+![Bildschirmfoto 2021-01-02 um 10 08 02](https://user-images.githubusercontent.com/13385119/103454250-6a058a80-4ce2-11eb-835b-67f9b5a372a8.png)
 
-Changes are **not** persisted to the report until the save button is pressed.
+* Filters in reports are **not** saved automatically
+* Use the save icon (warning color on the right)
+* A report is reset to its saved state when reopening
+
 
 ## Filter
 * any column besides the key figure can be selected
