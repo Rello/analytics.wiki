@@ -1,14 +1,15 @@
 With the JSON datasource, you can extract data from an external JSON service
 
 ## Usecase
-- grab Nextcloud statistics from monitoring API (see below)
+- grab Nextcloud statistics from its own monitoring API (see below)
 
 ## Conditions
 - URL needs to be accessible by Nextcloud
+- Realtime or dataload
 
 ## Usage
-1. Report -> advanced config
-2. add "JSON" Dataload
+1. select report
+2. select "JSON" datasource
 3. maintain parameters
 4. testrun until the required parameters arrive
 
