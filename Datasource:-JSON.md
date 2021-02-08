@@ -16,16 +16,23 @@ With the JSON datasource, you can extract data from an external JSON service
 ## Input Parameter:
 - URL of json
 - authentication
-- json path
+- json path (multiple values separated by ",")
 - timestamp t/f
 
-### Example:
+### Example 1:
 Monitor the Nextcloud instance via its internal API
 - monitoring app needs to be enabled
 - access token needs to be created
 - URL: `http://server/nextcloud/ocs/v2.php/apps/serverinfo/api/v1/info?format=json`
 - Auth: `user:token` (from settings->security)
-- Path: `ocs/data/nextcloud/storage` (or/and `ocs/data/nextcloud/shares` in a second dataload)
+- Path: `ocs/data/nextcloud/storage,ocs/data/nextcloud/shares`)
 - Timestamp `true`
 
 ![Screenshot 2020-02-04 at 21 30 39](https://user-images.githubusercontent.com/13385119/73784357-998bda00-4795-11ea-8680-7ab337cc5b61.png)
+
+### Example 2:
+Monitor ethermine API
+- URL: `https://api.ethermine.org/miner/21795cd1cb4e26fdc165aae4028eb33729d11660/currentStats`
+- Auth: ``
+- Path: `data/currentHashrate,data/averageHashrate`
+- Timestamp `true`
