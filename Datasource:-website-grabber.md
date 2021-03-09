@@ -8,7 +8,7 @@ With the Regex html datasource, you can extract data from external web pages
 - the website can not use any kind of login or browser detection logic
 - the regex is using `preg_match_all` in php
 - the pattern must be prototyped externally. DA can only execute the given content
-- use sides like https://pt.functions-online.com/preg_match_all.html to develop the regex
+- use sides like https://regex101.com to develop the regex
 - the regex must include 2 groups with the titles (?<**value**>xxx) and (?<**dimension**>xxx)
 - the datasource is only available in advanced config with scheduling due to the required parameters
 
@@ -25,4 +25,4 @@ This will extract the number from the section "_Nr. 1 in Vietnamesisch lernen (B
 
 url: `https://www.amazon.de/dp/3964433578`
 
-regex: `/(<span class="zg_hrsr_rank">Nr. )(?<value>.*)(<\/span>\n    )(.*)(?<dimension>Vietnamesisch lernen)/`
+regex: `/(Bestseller-Rang:\n<\/span>\nNr. )(?<value>.*)( in Bücher)(.*)(?<dimension>Bücher)/`
