@@ -4,7 +4,7 @@
 - Github
 - [API](https://github.com/Rello/analytics/wiki/API)
 - [JSON](https://github.com/Rello/analytics/wiki/Datasource:-JSON)
-- [Register own datasource](https://github.com/Rello/analytics/wiki/Register-external-datasource)
+- [Register own datasource](https://github.com/Rello/analytics/wiki/Register-own-datasource)
 
 ### Integration
 - [Flow integration](https://github.com/Rello/analytics/wiki/Flow-integration) 
