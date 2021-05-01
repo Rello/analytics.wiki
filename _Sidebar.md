@@ -4,6 +4,7 @@
 - Github
 - [API](https://github.com/Rello/analytics/wiki/API)
 - [JSON](https://github.com/Rello/analytics/wiki/Datasource:-JSON)
+- [CSV](https://github.com/Rello/analytics/wiki/Datasource:-csv)
 - [Register own datasource](https://github.com/Rello/analytics/wiki/Register-own-datasource)
 
 ### Integration
