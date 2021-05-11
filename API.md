@@ -9,6 +9,12 @@ The REST API only applies to reports of type "Internal Database".
 * V2.0
     * [addData](https://github.com/Rello/analytics/wiki/API#adddata)
     * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
+* V3.0
+    * [dataAdd](https://github.com/Rello/analytics/wiki/API#dataAdd)
+    * [dataDelete](https://github.com/Rello/analytics/wiki/API#dataDelete)
+    * [dataGet](https://github.com/Rello/analytics/wiki/API#dataGet)
+    * [datasetsIndex](https://github.com/Rello/analytics/wiki/API#datasetsIndex)
+    * [datasetsDetail](https://github.com/Rello/analytics/wiki/API#datasetsDetail)
 
 ***
 
@@ -66,6 +72,37 @@ Format
         }
     ]
 }</code></pre>
+
+# V3.0
+## dataAdd
+Add one or many data records. All records need to be provided in a data array [] - **this is different to V1.0**
+
+Endpoint
+* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/add`
+
+## dataDelete
+Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
+
+Endpoint
+* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/delete`
+
+## dataGet
+Get all data for a report
+
+Endpoint
+* `GET /nextcloud/apps/analytics/api/3.0/data/{datasetId}`
+
+## datasetsIndex
+List of all reports
+
+Endpoint
+* `GET /nextcloud/apps/analytics/api/3.0/datasets`
+
+## datasetsDetail
+Metadata of a report
+
+Endpoint
+* `GET /nextcloud/apps/analytics/api/3.0/datasets/{datasetId}`
 
 ***
 Example CURL:
