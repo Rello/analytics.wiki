@@ -30,10 +30,25 @@ Format
 
 # V2.0
 ## addData
-Add one or many data records. All records need to be provided in a data array [] - **this is different to V1.0**
-
 Endpoint
 * `/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}`
+
+Format
+<pre><code>see V3</code></pre>
+
+## removeData
+Endpoint
+* `/nextcloud/apps/analytics/api/2.0/deletedata/{datasetId}`
+
+Format
+<pre><code>see V3</code></pre>
+
+# V3.0
+## dataAdd
+Add one or many data records. All records need to be provided in a data array []
+
+Endpoint
+* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/add`
 
 Format
 <pre><code>{
@@ -53,11 +68,11 @@ Format
 * parameters can be named by the technical identifiers ('dimension1', 'dimension2', 'value')
 * parameters can be named like in the dataset definition (e.g. 'Column 1')
 
-## removeData
+## dataDelete
 Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
 
 Endpoint
-* `/nextcloud/apps/analytics/api/2.0/deletedata/{datasetId}`
+* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/delete`
 
 Format
 <pre><code>{
@@ -72,19 +87,6 @@ Format
         }
     ]
 }</code></pre>
-
-# V3.0
-## dataAdd
-Add one or many data records. All records need to be provided in a data array [] - **this is different to V1.0**
-
-Endpoint
-* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/add`
-
-## dataDelete
-Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
-
-Endpoint
-* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/delete`
 
 ## dataGet
 Get all data for a report
