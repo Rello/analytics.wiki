@@ -27,7 +27,7 @@ For reports based on stored data (type "internal database"), the data can be fil
 
 > ![Options](https://user-images.githubusercontent.com/13385119/86971751-fe4ac680-c171-11ea-948e-5dba93bb7f77.png)
 
-## Permissions for shared reports
+## Filter permissions for shared reports
 > ![Bildschirmfoto 2020-12-19 um 20 20 22](https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png)
 
 Permission given:
