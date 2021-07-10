@@ -14,7 +14,7 @@
 
 ### Reporting
 - [Advanced chart options](https://github.com/Rello/analytics/wiki/Advanced-chart-options) 
-- [Filter and display options](https://github.com/Rello/analytics/wiki/Filter,-display-options-&-drilldown)
+- [Filter and chart options](https://github.com/Rello/analytics/wiki/Filter,-chart-options-&-drilldown)
 - [Export / Import reports](https://github.com/Rello/analytics/wiki/Export-Import-reports)
 - [Analysis functions](https://github.com/Rello/analytics/wiki/Analysis-functions)
  
