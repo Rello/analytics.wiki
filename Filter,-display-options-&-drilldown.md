@@ -13,22 +13,23 @@ For reports based on stored data (type "internal database"), the data can be fil
 * only one filter per column
 * existing filters will be overwritten by new one
 
-> ![Filter](https://user-images.githubusercontent.com/13385119/86971738-f7bc4f00-c171-11ea-8a02-f1b740d4970d.png)
+<img src="https://user-images.githubusercontent.com/13385119/86971738-f7bc4f00-c171-11ea-8a02-f1b740d4970d.png" width="400px">
 
 ## Drilldown
 * the display of a column can be deactivated
 * the key figures are aggregated/summed, when a column is removed
 
-> ![Drilldown](https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png)
+<img src="https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png">
 
 ## Display options
 * select if a data series should be connected to the primary or secondary axis
 * change the chart type of individual data series
+* change the color of the data series
 
-> ![Options](https://user-images.githubusercontent.com/13385119/86971751-fe4ac680-c171-11ea-948e-5dba93bb7f77.png)
+<img src="https://user-images.githubusercontent.com/13385119/125174494-32fabf00-e1c6-11eb-94bc-ba17fa76ed72.png" width="400px">
 
 ## Filter permissions for shared reports
-> ![Bildschirmfoto 2020-12-19 um 20 20 22](https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png)
+<img src="https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png" width="400px">
 
 Permission given:
 - When opening the report, the saved filter status from the report owner will be set
