@@ -1,6 +1,6 @@
-For reports based on stored data (type "internal database"), the data can be filtered and the drilldown changed.
+Reports offer various options for customization, like filter, drilldown, display changes...
 
-![Bildschirmfoto 2021-01-02 um 10 08 02](https://user-images.githubusercontent.com/13385119/103454250-6a058a80-4ce2-11eb-835b-67f9b5a372a8.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="140" alt="Bildschirmfoto 2021-07-10 um 21 42 17" src="https://user-images.githubusercontent.com/13385119/125174713-b537b300-e1c7-11eb-9616-b443db0ef6a6.png">
 
 * Filters in reports are **not** saved automatically
 * Use the save icon (warning color on the right)
@@ -13,23 +13,23 @@ For reports based on stored data (type "internal database"), the data can be fil
 * only one filter per column
 * existing filters will be overwritten by new one
 
-<img src="https://user-images.githubusercontent.com/13385119/86971738-f7bc4f00-c171-11ea-8a02-f1b740d4970d.png" width="400px">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/86971738-f7bc4f00-c171-11ea-8a02-f1b740d4970d.png" width="400px">
 
 ## Drilldown
 * the display of a column can be deactivated
 * the key figures are aggregated/summed, when a column is removed
 
-<img src="https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png" width="200px">
 
-## Display options
+## Chart options
 * select if a data series should be connected to the primary or secondary axis
 * change the chart type of individual data series
 * change the color of the data series
 
-<img src="https://user-images.githubusercontent.com/13385119/125174494-32fabf00-e1c6-11eb-94bc-ba17fa76ed72.png" width="400px">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/125174494-32fabf00-e1c6-11eb-94bc-ba17fa76ed72.png" width="400px">
 
 ## Filter permissions for shared reports
-<img src="https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png" width="400px">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png" width="400px">
 
 Permission given:
 - When opening the report, the saved filter status from the report owner will be set
