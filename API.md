@@ -13,7 +13,8 @@ The REST API only applies to reports of type "Internal Database".
     * [dataAdd](https://github.com/Rello/analytics/wiki/API#dataAdd)
     * [dataDelete](https://github.com/Rello/analytics/wiki/API#dataDelete)
     * [dataGet](https://github.com/Rello/analytics/wiki/API#dataGet)
-    * [datasetsIndex](https://github.com/Rello/analytics/wiki/API#datasetsIndex)
+    * [datasetIndex](https://github.com/Rello/analytics/wiki/API#datasetIndex)
+    * [reportIndex](https://github.com/Rello/analytics/wiki/API#reportIndex)
     * [datasetsDetail](https://github.com/Rello/analytics/wiki/API#datasetsDetail)
 
 ***
@@ -94,11 +95,17 @@ Get all data for a report
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/data/{reportId}`
 
-## datasetsIndex
-List of all reports
+## datasetIndex
+List of all datasets
 
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/datasets`
+
+## reportIndex
+List of all reports
+
+Endpoint
+* `GET /nextcloud/apps/analytics/api/3.0/reports`
 
 ## datasetsDetail
 Metadata of a report
