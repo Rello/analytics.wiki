@@ -92,7 +92,7 @@ Format
 Get all data for a report
 
 Endpoint
-* `GET /nextcloud/apps/analytics/api/3.0/data/{datasetId}`
+* `GET /nextcloud/apps/analytics/api/3.0/data/{reportId}`
 
 ## datasetsIndex
 List of all reports
@@ -111,6 +111,8 @@ Example CURL:
 
 `curl -u user:password -d '{"data":[{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}]}' -X POST -H "Content-Type: application/json" http://***/nextcloud/apps/analytics/api/2.0/adddata/10
 `
+
+`curl -u user:password -X GET -H "Content-Type: application/json" https://***/nextcloud/apps/analytics/api/3.0/data/52`
 
 Example python:
 
