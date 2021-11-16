@@ -10,7 +10,7 @@ The REST API only applies to reports of type "Internal Database".
     * [addData](https://github.com/Rello/analytics/wiki/API#adddata)
     * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
 * V3.0
-    * [dataAdd](https://github.com/Rello/analytics/wiki/API#data-Add)
+    * [data Add](https://github.com/Rello/analytics/wiki/API#data-Add)
     * [dataDelete](https://github.com/Rello/analytics/wiki/API#data-Delete)
     * [dataGet](https://github.com/Rello/analytics/wiki/API#data-Get)
     * [datasetIndex](https://github.com/Rello/analytics/wiki/API#dataset-Index)
@@ -45,7 +45,7 @@ Format
 <pre><code>see V3</code></pre>
 
 # V3.0
-## data-Add
+## data Add
 Add one or many data records. All records need to be provided in a data array []
 
 Endpoint
