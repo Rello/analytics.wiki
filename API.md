@@ -128,7 +128,7 @@ passw = 'password'
 headers = {'Content-Type': 'application/json'}
 url = 'http://xxx/nextcloud/apps/analytics/api/1.0/adddata/' + '20'
 now = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-payload = {"data":[{'dimension1': sensor, 'dimension2': now, 'dimension3': value}]}
+payload = {"data":[{'dimension1': sensor, 'dimension2': now, 'value': value}]}
 r = requests.post(url, json=payload, headers=headers, auth=(user, passw))
 `
 
