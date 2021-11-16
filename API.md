@@ -10,12 +10,12 @@ The REST API only applies to reports of type "Internal Database".
     * [addData](https://github.com/Rello/analytics/wiki/API#adddata)
     * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
 * V3.0
-    * [data Add](https://github.com/Rello/analytics/wiki/API#data-Add)
-    * [dataDelete](https://github.com/Rello/analytics/wiki/API#data-Delete)
-    * [dataGet](https://github.com/Rello/analytics/wiki/API#data-Get)
-    * [datasetIndex](https://github.com/Rello/analytics/wiki/API#dataset-Index)
-    * [reportIndex](https://github.com/Rello/analytics/wiki/API#report-Index)
-    * [reportDetail](https://github.com/Rello/analytics/wiki/API#report-Detail)
+    * [data add](https://github.com/Rello/analytics/wiki/API#data-add)
+    * [data delete](https://github.com/Rello/analytics/wiki/API#data-delete)
+    * [data get](https://github.com/Rello/analytics/wiki/API#data-get)
+    * [dataset index](https://github.com/Rello/analytics/wiki/API#dataset-index)
+    * [report index](https://github.com/Rello/analytics/wiki/API#report-index)
+    * [report Detail](https://github.com/Rello/analytics/wiki/API#report-detail)
 
 ***
 
@@ -45,7 +45,7 @@ Format
 <pre><code>see V3</code></pre>
 
 # V3.0
-## data Add
+## data add
 Add one or many data records. All records need to be provided in a data array []
 
 Endpoint
@@ -69,7 +69,7 @@ Format
 * parameters can be named by the technical identifiers ('dimension1', 'dimension2', 'value')
 * parameters can be named like in the dataset definition (e.g. 'Column 1')
 
-## data-Delete
+## data delete
 Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
 
 Endpoint
@@ -89,25 +89,25 @@ Format
     ]
 }</code></pre>
 
-## data-Get
+## data get
 Get all data for a report
 
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/data/{reportId}`
 
-## dataset-Index
+## dataset index
 List of all datasets
 
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/datasets`
 
-## report-Index
+## report index
 List of all reports
 
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/reports`
 
-## report-Detail
+## report detail
 Metadata of a report
 
 Endpoint
