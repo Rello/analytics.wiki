@@ -32,7 +32,8 @@ Monitor the Nextcloud instance via its internal API
 
 ### Example 2:
 Monitor ethermine API
-- URL: `https://api.ethermine.org/miner/21795cd1cb4e26fdc165aae4028eb33729d11660/currentStats`
+- URL: `https://api.ethermine.org/miner/0x70CEC2d62EcDeebd19CE87EBAf01c6d9546BF407/currentStats`
+- Method: GET
 - Auth: ``
 - Path: `data/currentHashrate,data/averageHashrate`
 - Timestamp `true`
