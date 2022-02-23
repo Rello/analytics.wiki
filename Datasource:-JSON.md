@@ -15,9 +15,13 @@ With the JSON datasource, you can extract data from an external JSON service
 
 ## Input Parameter:
 - URL of json
-- authentication
-- json path (multiple values separated by ",")
-- timestamp t/f
+- Authentication
+- Object path for non-array values: multiple values can be selected. they need to be separated by ",". _**See Example 1**_
+- Object path for array values: a whole dataset can be selected by choosing the columns within `{dimension1,dimension2,value}`. _**See Example 3**_
+- HTTP method to choose GET/POST
+- Request body - in case the request requires data to be sent
+- Content-Type (default application/json)
+- Timestamp t/f - if the data should be stored with the timestamp of the data loading; to keep a historic snapshot; not for array values
 
 ### Example 1:
 Monitor the Nextcloud instance via its internal API
@@ -25,15 +29,24 @@ Monitor the Nextcloud instance via its internal API
 - access token needs to be created
 - URL: `http://server/nextcloud/ocs/v2.php/apps/serverinfo/api/v1/info?format=json`
 - Auth: `user:token` (from settings->security)
-- Path: `ocs/data/nextcloud/storage,ocs/data/nextcloud/shares`
+- Object path: `ocs/data/nextcloud/storage,ocs/data/nextcloud/shares`
 - Timestamp `true`
 
-![Screenshot 2020-02-04 at 21 30 39](https://user-images.githubusercontent.com/13385119/73784357-998bda00-4795-11ea-8680-7ab337cc5b61.png)
+![Screenshot](https://user-images.githubusercontent.com/13385119/73784357-998bda00-4795-11ea-8680-7ab337cc5b61.png)
 
 ### Example 2:
 Monitor ethermine API
 - URL: `https://api.ethermine.org/miner/0x70CEC2d62EcDeebd19CE87EBAf01c6d9546BF407/currentStats`
+- Object path: `data/currentHashrate,data/averageHashrate`
 - Method: GET
-- Auth: ``
-- Path: `data/currentHashrate,data/averageHashrate`
 - Timestamp `true`
+
+### Example 3:
+Get history of BTC/EUR values
+- URL: `https://cex.io/api/price_stats/BTC/EUR`
+- Object path: `{BTC,tmsp,price}`
+- Method: POST
+- Request body: `{"lastHours": 24,"maxRespArrSize": 100}`
+- Timestamp `false`
+
+![Screenshot](https://user-images.githubusercontent.com/13385119/155363610-139b702e-03c7-49c9-9965-efb522d6ef69.png)
