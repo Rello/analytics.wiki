@@ -1,6 +1,6 @@
 **Do you like Analytics?**
 
-A little motivation for drinks or so will keep the ideas flowing and the releases growing :-)
+A little motivation will keep the ideas flowing and the releases growing :-)
 <br>Thank you for your support, ideas, and feature requests …
 
 ## GitHub Sponsor
