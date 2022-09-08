@@ -25,4 +25,4 @@ This will extract the number from the section "_Nr. 1 in Vietnamesisch lernen (B
 
 url: `https://www.amazon.de/dp/3964433578`
 
-regex: `/(Bestseller-Rang:\n<\/span>\nNr. )(?<value>.*)( in Bücher)(.*)(?<dimension>Bücher)/`
+regex: `/("> Nr. )(?<value>.*)( in)(.*)(hrsr_books'>)(?<dimension>Vietnamesisch lernen)/`
