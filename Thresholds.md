@@ -13,4 +13,4 @@ https://www.youtube.com/watch?v=qnNZafE7ECM
 **Text variables** <br>can be used for thresholds, like `%today%`, `%next day%` (=tomorrow), `%next 2 days%` (=day after tomorrow)
 
 **Examples:**<br>
-![Bildschirmfoto 2022-09-12 um 15 30 32](https://user-images.githubusercontent.com/13385119/189667124-864146f1-d6cc-43e7-a4c9-484d9f3fbd41.png)
+![Bildschirmfoto 2022-09-12 um 15 40 54](https://user-images.githubusercontent.com/13385119/189669311-f0d84a62-66b7-4a10-aedd-0d75dfd40442.png)
