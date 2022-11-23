@@ -14,3 +14,5 @@ https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 * Input data just has day/month like "12.03" and missing year <br>`{"scales": {"xAxes": {"time": {"parser" : "DD.MM"}}}}`
 
 * Input data is based on unix timestamp <br>`{"scales": {"xAxes": {"time": {"parser" : "X"}}}}`
+
+* change the standard y-axis by using "primary" <br> `{"scales": {"primary":{"min": -10, "max": 40}}}`
