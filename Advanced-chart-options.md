@@ -1,4 +1,4 @@
-Analytics is using a predefined set of chart options to work with most use cases and devices. If specific options are required, the chart can be manipulated on per-report level.
+Analytics is using a predefined set of chart options to work with most use cases and devices. <br>If specific optimizations are required, the chart can be manipulated on report level.
 
 Advanced chart options can be entered in the report definition below the chart type
 
@@ -16,3 +16,7 @@ https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 * Input data is based on unix timestamp <br>`{"scales": {"xAxes": {"time": {"parser" : "X"}}}}`
 
 * change the standard y-axis by using "primary" <br> `{"scales": {"primary":{"min": -10, "max": 40}}}`
+
+### Debugging
+Getting advanced parameters correct can be challenging with the chartjs api. To support analysis and debugging, you can access the generated chart object by using the following in the browser console
+`OCA.Analytics.chartObject`
