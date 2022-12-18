@@ -10,7 +10,7 @@
 ### Integration
 - [Flow integration](https://github.com/Rello/analytics/wiki/Flow-integration) 
 - [Thresholds](https://github.com/Rello/analytics/wiki/Thresholds)
-- [Automation-(load-&-delete)](https://github.com/Rello/analytics/wiki/Automation-(load-&-delete))
+- [Automation (load & delete)](https://github.com/Rello/analytics/wiki/Automation-(load-&-delete))
 - [Sharing](https://github.com/Rello/analytics/wiki/Sharing)
 
 ### Reporting
