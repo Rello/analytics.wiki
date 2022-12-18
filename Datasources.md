@@ -7,3 +7,5 @@ The following data sources are currently available
 * `Local File: Spreadsheet` read data form a spreadsheet (e.g. excel) within nextcloud files
 * `GitHub` read the download statistics of a repository (e.g. your nextcloud app)
 * `HTML grabber` regex extractor für websites
+
+See the [Automation](https://github.com/Rello/analytics/wiki/Automation-(load-&-delete)) section for scheduled data loading
