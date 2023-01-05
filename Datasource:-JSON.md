@@ -3,26 +3,24 @@ With the JSON datasource, you can extract data from an external JSON service
 ## Usecase
 - grab Nextcloud statistics from its own monitoring API (see below)
 
-## Conditions
+## Prerequisite
 - URL needs to be accessible by Nextcloud
-- Realtime or dataload
 
 ## Usage
-1. select report
-2. select "JSON" datasource
-3. maintain parameters
-4. testrun until the required parameters arrive
-
-## Input Parameter:
+1. Realtime data source in the report settings
+2. Store data in the data set automation
+ 
+## Input Parameter
 - URL of json
 - Authentication
-- Object path for non-array values: multiple values can be selected. they need to be separated by ",". _**See Example 1**_
-- Object path for array values: a whole dataset can be selected by choosing the columns within `{dimension1,dimension2,value}`. _**See Example 3**_
+- Object path for non-array values: multiple values extracted at once. They need to be separated by ",". _**See Example 1**_
+- Object path for array values: a whole dataset can be selected by choosing the columns within `{dimension1,dimension2,value}`. _**See Example 3, 4**_
 - HTTP method to choose GET/POST
 - Request body - in case the request requires data to be sent
 - Content-Type (default application/json)
-- Timestamp t/f - if the data should be stored with the timestamp of the data loading; to keep a historic snapshot; not for array values
+- Timestamp - if the data should be stored with the timestamp of the data loading; to keep a historic snapshot; not for array values
 
+## Examples
 ### Example 1:
 Monitor the Nextcloud instance via its internal API
 - monitoring app needs to be enabled
@@ -50,3 +48,8 @@ Get history of BTC/EUR values
 - Timestamp `false`
 
 ![Screenshot](https://user-images.githubusercontent.com/13385119/155363610-139b702e-03c7-49c9-9965-efb522d6ef69.png)
+
+### Example 4:
+Read an array of values from a sub-path of the json.
+<br>Absolute and array paths can be combined
+- Object path: `data/data{forecast,from,intensity/forecast}`
