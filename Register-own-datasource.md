@@ -5,6 +5,7 @@ The app must register `DatasourceEvent` and implement `IDatasource` to deliver t
 ### /lib/AppInfo/Application.php
 ```
 use OCA\Analytics\Datasource\DatasourceEvent;
+use OCA\xxx\Listener\AnalyticsDatasourceListener;
 ...
 
 public function register(IRegistrationContext $context): void
@@ -20,7 +21,7 @@ declare(strict_types=1);
 
 namespace OCA\xxx\Listener;
 
-use OCA\xxx\Datasource\Data;
+use OCA\xxx\Datasource\AnalyticsDatasource;
 use OCA\Analytics\Datasource\DatasourceEvent;
 use OCP\EventDispatcher\Event;
 use OCP\EventDispatcher\IEventListener;
@@ -36,7 +37,7 @@ class AnalyticsDatasourceListener implements IEventListener {
 }
 ```
 
-### /lib/Datasource/Date.php
+### /lib/Datasource/AnalyticsDatasource
 must implement [IDatasource](https://github.com/Rello/analytics/blob/master/lib/Datasource/IDatasource.php);
 
 [Example](https://github.com/Rello/analytics/blob/master/lib/Datasource/Github.php)
