@@ -9,7 +9,7 @@ use OCA\Analytics\Datasource\DatasourceEvent;
 
 public function register(IRegistrationContext $context): void
 {
-    $context->registerEventListener(DatasourceEvent::class, Listener::class);
+    $context->registerEventListener(DatasourceEvent::class, AnalyticsDatasourceListener::class);
 }
 ```
 
@@ -25,7 +25,7 @@ use OCA\Analytics\Datasource\DatasourceEvent;
 use OCP\EventDispatcher\Event;
 use OCP\EventDispatcher\IEventListener;
 
-class Listener implements IEventListener {
+class AnalyticsDatasourceListener implements IEventListener {
     public function handle(Event $event): void {
         if (!($event instanceof DatasourceEvent)) {
             // Unrelated
