@@ -1,10 +1,10 @@
-Additional settings are available in the advanced configuration section of Data Analyitcs
+Additional settings are available in the dataset maintenance section of Data Analyitcs
 
 * Dataloads
 * Thresholds
 * Scheduling
 
-To access the advanced configuration section, use the "..." icon next to any report
+To access the dataset maintenance section, use the "..." icon next to any report
 
 ![Settings menu](https://raw.githubusercontent.com/Rello/analytics/master/screenshots/settings_menu.png)
 
