@@ -16,7 +16,7 @@ Reports offer various options for customization, like filter, drilldown, display
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/155228705-a131834f-59b9-46fb-99e3-7479459502f6.png" width="400px">
 
-Text variables:
+## Text variables:
 * available combinations: `last|next|current` `day|days|week|weeks|month|months|year|years` + `today`, `yesterday`
 * examples: %last 2 years%, %current month%, %last week%, %yesterday%, %today%
 * per default, the variables will be replaced with a date/time string in the format `Y-m-d H:m:s`
