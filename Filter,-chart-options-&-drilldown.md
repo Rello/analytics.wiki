@@ -21,6 +21,7 @@ Reports offer various options for customization, like filter, drilldown, display
 * examples: %last 2 years%, %current month%, %last week%, %yesterday%, %today%
 * per default, the variables will be replaced with a date/time string in the format `Y-m-d H:m:s`
 * if a different format is required, it can be added in `()` after the text variable (see picture above)
+* example: `%current month% (m/Y)` will create `06/2023`
 
 ## Drilldown
 * the display of a column can be deactivated
