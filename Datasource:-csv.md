@@ -1,4 +1,5 @@
 With the local or external csv datasource, you can extract data from a comma separated file
+Attention: a numeric value is expected in the last column. If not available, add a "1"
 
 ## Usecase
 - any public data
