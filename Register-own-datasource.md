@@ -21,7 +21,7 @@ declare(strict_types=1);
 
 namespace OCA\xxx\Listener;
 
-use OCA\xxx\Datasource\AnalyticsDatasource;
+use OCA\xxx\Analytics\AnalyticsDatasource;
 use OCA\Analytics\Datasource\DatasourceEvent;
 use OCP\EventDispatcher\Event;
 use OCP\EventDispatcher\IEventListener;
@@ -37,7 +37,7 @@ class AnalyticsDatasourceListener implements IEventListener {
 }
 ```
 
-### /lib/Datasource/AnalyticsDatasource
+### /lib/Analytics/AnalyticsDatasource
 must implement [IDatasource](https://github.com/Rello/analytics/blob/master/lib/Datasource/IDatasource.php);
 
 [Example](https://github.com/Rello/analytics/blob/master/lib/Datasource/Github.php)
