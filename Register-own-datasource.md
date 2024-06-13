@@ -37,7 +37,11 @@ class AnalyticsDatasourceListener implements IEventListener {
 }
 ```
 
-### /lib/Analytics/AnalyticsDatasource
+### /lib/Analytics/AnalyticsDatasource.php
 must implement [IDatasource](https://github.com/Rello/analytics/blob/master/lib/Datasource/IDatasource.php);
 
 [Example](https://github.com/Rello/analytics/blob/master/lib/Datasource/Github.php)
+
+### implementation examples:
+[Forms](https://github.com/nextcloud/forms/tree/main/lib);
+[Tables](https://github.com/nextcloud/tables/tree/main/lib);
