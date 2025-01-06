@@ -12,7 +12,22 @@ The following data sources are currently available
 
 See the [Automation](https://github.com/Rello/analytics/wiki/Automation-(load-&-delete)) section for scheduled data loading
 
-### Disable data sources
-Data sources can be disabled globally by their ID
+## Disable data sources
+Individual data sources can be disabled globally by their ID.
 
 `occ config:app:set analytics disabledDataSources --type=string --value="1,3,4"`
+
+Internal data sources have 1 digits.
+* `External: csv` 4
+* `External: JSON` 6
+* `Local: csv` 1
+* `Local: JSON` 2
+* `Local: Spreadsheet` 7
+* `GitHub` 3
+* `HTML grabber` 5
+
+External data sources have '99' + its digits.<br>
+Data sources from the [Analytics Source Pack](https://apps.nextcloud.com/apps/analytics_sourcepack)
+* `Odoo` 9925
+* `Salesfroce` 9923
+* `User Quota` 9928
