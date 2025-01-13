@@ -1,18 +1,30 @@
-Reports offer various options for customization, like filter, drilldown, display changes...
+## Reports Customization Options
+
+Reports offer various options for customization, such as filtering, drilldown, and display adjustments.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="140" alt="Bildschirmfoto 2021-07-10 um 21 42 17" src="https://user-images.githubusercontent.com/13385119/125174713-b537b300-e1c7-11eb-9616-b443db0ef6a6.png">
 
-* Filters in reports are **not** saved automatically
-* Use the save icon (warning color on the right)
-* A report is reset to its saved state when reopening
+### Important Notes:
+- **Filters in reports are not saved automatically.**  
+  To save your filters, click the save icon (highlighted in warning color on the right).
+- When reopening a report, it will reset to its saved state.
 
+
+---
 
 ## Filter
-* any column besides the key figure can be selected
-* available operators are =, >, <, IN (list of values), LIKE (contains)
-* only one filter per column
-* existing filters will be overwritten by new one
-* filter can use dynamic text variables. See below.
+
+### Key Features:
+- **Selectable Columns:** Any column besides the key figure can be filtered.
+- **Available Operators:**  
+  - `=`  
+  - `>`  
+  - `<`  
+  - `IN` (list of values)  
+  - `LIKE` (contains)  
+- **One Filter per Column:** Each column can have only one active filter at a time.
+- **Overwriting Filters:** Existing filters will be replaced by new ones.
+- **Dynamic Text Variables:** Filters can use dynamic text variables. See the [Text Variables](#text-variables) section below.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/155228705-a131834f-59b9-46fb-99e3-7479459502f6.png" width="400px">
 
@@ -34,25 +46,25 @@ Reports offer various options for customization, like filter, drilldown, display
   * `%today% (X)` will create `1736640000`
 
 ## Drilldown
-* the display of a column can be deactivated
-* the key figures are aggregated/summed, when a column is removed
+- The display of a column can be deactivated.
+- Key figures are aggregated/summed when a column is removed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/86971763-030f7a80-c172-11ea-9bc3-31946102be27.png" width="200px">
 
-## Chart options
-* select if a data series should be connected to the primary or secondary axis
-* change the chart type of individual data series
-* change the color of the data series
+## Chart Options
+- Choose whether a data series should be connected to the **primary** or **secondary axis**.
+- Change the chart type for individual data series.
+- Adjust the color of each data series.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/125174494-32fabf00-e1c6-11eb-94bc-ba17fa76ed72.png" width="400px">
 
-## Filter permissions for shared reports
+## Filter Permissions for Shared Reports
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/102697638-a1caf780-4237-11eb-8bbb-e3d55913755c.png" width="400px">
 
-Permission given:
-- When opening the report, the saved filter status from the report owner will be set
-- the user can change the filter and navigate within the report
-- the settings are not saved. the report is back to initial when re-opened
+### When Permission is **Granted**:
+- Upon opening the report, the saved filter status from the report owner will be applied.
+- Users can change the filter and navigate within the report.
+- **Note:** Settings are not saved; the report resets to its initial state when reopened.
 
-Permission not given:
-- the user will only see the navigational state which was set by the report owner
+### When Permission is **Not Granted**:
+- Users will only see the navigational state set by the report owner.
