@@ -12,16 +12,26 @@ Reports offer various options for customization, like filter, drilldown, display
 * available operators are =, >, <, IN (list of values), LIKE (contains)
 * only one filter per column
 * existing filters will be overwritten by new one
-* filter can use dynamic text variables in the format %`direction` `offset` `unit`%
+* filter can use dynamic text variables. See below.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/13385119/155228705-a131834f-59b9-46fb-99e3-7479459502f6.png" width="400px">
 
-## Text variables:
-* available combinations: `last|next|current` `day|days|week|weeks|month|months|year|years` + `today`, `yesterday`
-* examples: %last 2 years%, %current month%, %last week%, %yesterday%, %today%
+## Text variables
+### Value
+* format %`direction` `offset` `unit`%
+* available combinations
+  * `last|next|current` + `day|days|week|weeks|month|months|year|years` 
+  * `today`, `yesterday`
+* examples
+  * %last 2 years%, %current month%, %last week%, %yesterday%, %today%
+
+### Format
 * per default, the variables will be replaced with a date/time string in the format `Y-m-d H:m:s`
-* if a different format is required, it can be added in `()` after the text variable (see picture above)
-* example: `%current month% (m/Y)` will create `06/2023`
+* different formats can be added in `()` after the text variable (see picture above)
+* all valid php date formats are possible, including `X` or `U` for unix timestamps
+* example
+  * `%current month% (m/Y)` will create `06/2023`
+  * `%today% (X)` will create `1736640000`
 
 ## Drilldown
 * the display of a column can be deactivated
