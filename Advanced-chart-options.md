@@ -18,6 +18,8 @@ https://www.chartjs.org/docs/latest/axes/cartesian/time.html
 
 * change the standard y-axis by using "primary" <br> `{"scales": {"primary":{"min": -10, "max": 40}}}`
 
+* axis description <br> `{"scales":{"primary": {"title": { "display": "true","text": "Duration (ms)"}}}}`
+
 ### Examples from user questions (data options):
 
 * remove the area color for a chart with only one line <br>`{"0": {"fill":"false"}}`
