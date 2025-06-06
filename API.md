@@ -16,7 +16,8 @@ The REST API only applies to reports of type "Internal Database".
     * [dataset index](https://github.com/Rello/analytics/wiki/API#dataset-index)
     * [report index](https://github.com/Rello/analytics/wiki/API#report-index)
     * [report Detail](https://github.com/Rello/analytics/wiki/API#report-detail)
-
+* V4.0
+    * [data add](https://github.com/Rello/analytics/wiki/API#data-add)
 ***
 
 # V1.0
@@ -112,6 +113,18 @@ Metadata of a report
 
 Endpoint
 * `GET /nextcloud/apps/analytics/api/3.0/report/{reportId}`
+
+# V4.0
+## data add
+Add one or many data records. All records need to be provided in a data array []
+**As of v4, %currentDate% will be parsed with the format Y-m-d. v3 is used for localized format**
+
+Endpoint
+* `POST /nextcloud/apps/analytics/api/4.0/data/{datasetId}/add`
+
+Format
+<pre><code>see V3</code></pre>
+
 
 ***
 Example CURL:
