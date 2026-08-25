@@ -1,16 +1,16 @@
-Thresholds can be used to mark data in the report and the dashboard with different colors or to send (push) notifications when certain values are reached. Different options are available:
+# Thresholds
 
-* `=` equal
-* `>` greater than
-* `<` less than
-* `<=` less equal
-* `>=` greater equal
-* `!=` not equal
-* `new record` - just used for notifications; checks if a new record is added (not updated); Any number can be used for the value. It will not be evaluated
+Thresholds highlight values in reports and can send Nextcloud notifications. Configure them from **Dataset maintenance → Thresholds**.
 
-https://www.youtube.com/watch?v=qnNZafE7ECM
+The current UI provides:
 
-**Text variables** <br>can be used for thresholds, like `%today%`, `%next day%` (=tomorrow), `%next 2 days%` (=day after tomorrow)
+- `=` equal to
+- `>` greater than
+- `<` less than
+- `contains`
+- `list of values`
+- **Notification for new records**, which sends a notification only when a row is newly inserted
 
-**Examples:**<br>
-![Bildschirmfoto 2022-09-12 um 15 40 54](https://user-images.githubusercontent.com/13385119/189669311-f0d84a62-66b7-4a10-aedd-0d75dfd40442.png)
+Choose the target column, operator, value, severity, and whether table coloring applies to the single value or the whole row. Notification severity sends an alert; red, yellow, and green severities color the report where supported.
+
+Thresholds are evaluated in their displayed order. Drag them to change that order. Date variables such as `%current day%`, `%next day%`, and `%next 2 days%` can be used as a threshold value.

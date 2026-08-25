@@ -1,26 +1,5 @@
-# Product Prices
-monitor the price of a product on Amazon and display in a timeline report
+# Historical Amazon example
 
-### Report
-* Type: Internal Database
+This page is retained only to explain why Amazon scraping is not recommended. Amazon product markup, prices, availability, and anti-bot behavior change frequently, so old regular expressions for product prices or sales ranks are unreliable.
 
-### Advanced -> Dataload
-* Datasource: `HTML Grabber`
-* URl: `https://www.amazon.com/Seagate-IronWolf-10TB-Internal-Drive/dp/B085ZB51HW`
-* regex: `/<span id=\"(?<dimension>.*)block_ourprice\".*>\$(?<value>.*)<\/span>/`
-* Timestamp of dataload: `true`
-* Delete data before load: `no`
-
-
-# Book Sales Rank
-monitor the sales rank of a product on Amazon and display in a timeline report
-
-### Report
-* Type: Internal Database
-
-### Advanced -> Dataload
-* Datasource: `HTML Grabber`
-* URl: `https://www.amazon.com/Seagate-IronWolf-10TB-Internal-Drive/dp/B085ZB51HW`
-* regex: `/<span id=\"(?<dimension>.*)block_ourprice\".*>\$(?<value>.*)<\/span>/`
-* Timestamp of dataload: `true`
-* Delete data before load: `no`
+Use a documented product API or another stable data source instead. If you must scrape a page you are permitted to access, follow the [Website grabber](Datasource:-website-grabber) guide, build a fresh expression from the current response, and expect ongoing maintenance.

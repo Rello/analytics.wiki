@@ -1,19 +1,12 @@
-To access the settings, use the "..." icon next to any report
+# Report settings
+
+Open a report and use its **…** menu to access report settings.
 
 ![Settings menu](https://raw.githubusercontent.com/Rello/analytics/master/screenshots/settings_menu.png)
-***
-The basic settings offer the most common settings for a report
-* **Report**: define the presentation of the report<br>
-Reports can use text variable like %lastUpdate% in the title. Please use the icon next to the text box
-* **Data**: enter / import / upload data into the report
-* **Sharing**
 
+- **Report** controls the presentation. Titles and subheaders can use `%currentDate%`, `%currentTime%`, `%now%`, `%lastUpdateDate%`, `%lastUpdateTime%`, and `%owner%`.
+- **Data** lets you enter, import, or upload data for Internal Database reports.
+- **Sharing** manages user, group, and public-link access. See [Sharing](Sharing).
+- **Dataset maintenance** contains data loads and deletion jobs. See [Dataset maintenance](Dataset-maintenance).
 
-***
-
-For advanced settings, a separate section is available
-* Dataloads
-* Thresholds
-* Scheduling
-
-[Advanced configuration](https://github.com/Rello/analytics/wiki/Advanced-configuration)
+See [Reports and datasets](Reports-and-datasets) for the difference between report-level settings and shared dataset data.

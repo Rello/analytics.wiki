@@ -1,18 +1,18 @@
-Nextcloud Flow (as of NC18) can be used as a file monitor and upload data into a report automatically.
+# Flow integration
 
-## Usecase
-* monitor a file for updates via texteditor or office
-* receive data via webdav and not via Analytics' API
+Analytics registers a user-scoped Nextcloud Flow operation named **Analytics – Import data into an existing dataset**.
 
-## Conditions
-* file must be a valid format for a report
-* only reports of type "internal database" can store data
-* test with a manual file-import first (Analytics -> Report -> Settings -> Data -> Import -> From file)
-* Flow does not post error messages
+## Use cases
 
-## Usage
-* Settings -> Personal -> Flow
-* Add to Analytics -> Add new flow -> set conditions -> select existing report
+- Import a changed CSV, JSON, or spreadsheet file into an Internal Database dataset.
+- Trigger an existing data load when a matching file event occurs; the file name is passed to the data load. This is useful for local sources that read a timestamp from the filename.
 
-![Flow Screenshot](https://raw.githubusercontent.com/Rello/analytics/master/screenshots/flow.png)
+## Configure a flow
 
+1. Create and test the target report or data load manually.
+2. Open **Settings → Personal → Flow**.
+3. Add a rule with the file conditions you need.
+4. Choose the Analytics operation and select either a dataset import or a data load.
+5. Upload or change a matching file and verify the result.
+
+Direct file import requires an Internal Database target and a supported file format. A Flow-triggered data load follows that data source’s own requirements. Flow does not present Analytics errors in the UI; use a manual test and [Data-load troubleshooting](Data-load-troubleshooting) when a load does not appear.

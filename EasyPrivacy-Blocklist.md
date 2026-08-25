@@ -1,6 +1,5 @@
-EasyPrivacy is a blocklist by https://easylist.to/
-This is used in e.g. AdBlock, uBlock, BRAVE Browser
+# Browser content blockers
 
-Unfortunately there is a filter for `/analytics/js$script` which blocks all Data Analytics javascripts
+Some EasyPrivacy-compatible browser extensions block Analytics JavaScript because their rules broadly match `analytics`. A blank report or the in-app “Javascript issue” message can result.
 
-due to this, the blockers need to be deactivated for the domain of the app/report you want to access
+Allow the Nextcloud origin in the blocker for the affected user, then reload the page. Restrict the exception to that origin; do not disable the blocker globally. If the issue remains, check the browser developer console and the [Data-load troubleshooting](Data-load-troubleshooting) guide.

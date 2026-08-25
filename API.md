@@ -1,155 +1,60 @@
-The REST API only applies to reports of type "Internal Database".
-1. create an application password for the api connection in user->setting->security
-2. use the POST method
+# REST API
 
-***
+The REST API is for **Internal Database** datasets. Authenticate as the dataset owner. For scripts and integrations, use an application password from **Personal settings → Security** rather than the account password.
 
-* V1.0
-    * [addData](https://github.com/Rello/analytics/wiki/API#add-data)
-* V2.0
-    * [addData](https://github.com/Rello/analytics/wiki/API#adddata)
-    * [removeData](https://github.com/Rello/analytics/wiki/API#removeData)
-* V3.0
-    * [data add](https://github.com/Rello/analytics/wiki/API#data-add)
-    * [data delete](https://github.com/Rello/analytics/wiki/API#data-delete)
-    * [data get](https://github.com/Rello/analytics/wiki/API#data-get)
-    * [dataset index](https://github.com/Rello/analytics/wiki/API#dataset-index)
-    * [report index](https://github.com/Rello/analytics/wiki/API#report-index)
-    * [report Detail](https://github.com/Rello/analytics/wiki/API#report-detail)
-* V4.0
-    * [data add](https://github.com/Rello/analytics/wiki/API#data-add)
-***
+All examples use Basic authentication and JSON:
 
-# V1.0
-## add data
-Add one data record to a dataset
+```sh
+curl --user 'user:app-password' \
+  --header 'Content-Type: application/json' \
+  --data '{"data":[{"dimension1":"2026-08-25","dimension2":"server-a","value":"42"}]}' \
+  'https://cloud.example/apps/analytics/api/4.0/data/10/add'
+```
 
-Endpoint
-* `/nextcloud/apps/analytics/api/1.0/adddata/{datasetId}`
+## Current API: v4
 
-Format
-* `{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}`
+### Add data
 
-# V2.0
-## addData
-Endpoint
-* `/nextcloud/apps/analytics/api/2.0/adddata/{datasetId}`
+`POST /nextcloud/apps/analytics/api/4.0/data/{datasetId}/add`
 
-Format
-<pre><code>see V3</code></pre>
+Pass a `data` array. Every record needs `dimension1`, `dimension2`, and `value`, either by those technical names or by the matching dataset column labels.
 
-## removeData
-Endpoint
-* `/nextcloud/apps/analytics/api/2.0/deletedata/{datasetId}`
+```json
+{
+  "data": [
+    {"dimension1": "%currentDate%", "dimension2": "server-a", "value": "42"},
+    {"Date": "2026-08-25", "Host": "server-b", "Load": "38"}
+  ]
+}
+```
 
-Format
-<pre><code>see V3</code></pre>
+In v4, `%currentDate%` uses the ISO `Y-m-d` format. The endpoint creates or updates matching records.
 
-# V3.0
-## data add
-Add one or many data records. All records need to be provided in a data array []
+## v3 read and delete endpoints
 
-Endpoint
-* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/add`
+These endpoints remain available:
 
-Format
-<pre><code>{
-    "data":[
-        {
-            "dimension1": "x", 
-            "dimension2": "y",
-            "value": "1,1"
-        },
-        {
-            "Column 1": "x", 
-            "Free Text": "y",
-            "Percentage": "12"
-        }
-    ]
-}</code></pre>
-* parameters can be named by the technical identifiers ('dimension1', 'dimension2', 'value')
-* parameters can be named like in the dataset definition (e.g. 'Column 1')
+| Purpose | Endpoint |
+| --- | --- |
+| Add data | `POST /api/3.0/data/{datasetId}/add` |
+| Delete data | `POST /api/3.0/data/{datasetId}/delete` |
+| Read report data | `GET /api/3.0/data/{reportId}` |
+| List datasets | `GET /api/3.0/datasets` |
+| List reports | `GET /api/3.0/reports` |
+| Read report metadata | `GET /api/3.0/report/{reportId}` |
 
-## data delete
-Remove existing data from a dataset. Wildcards are allowed. Both parameters are mandatory.
+Delete requests use a `delete` array. `*` is a wildcard:
 
-Endpoint
-* `POST /nextcloud/apps/analytics/api/3.0/data/{datasetId}/delete`
+```json
+{"delete":[{"dimension1":"2026-08-*","dimension2":"server-a"}]}
+```
 
-Format
-<pre><code>{
-    "delete":[
-        {
-            "dimension1": "x", 
-            "dimension2": "y"
-        },
-        {
-            "Column 1": "a*", 
-            "Free Text": "*"
-        }
-    ]
-}</code></pre>
+## Legacy v1 and v2
 
-## data get
-Get all data for a report
+Use v4 for new integrations. v1 and v2 are retained for compatibility only.
 
-Endpoint
-* `GET /nextcloud/apps/analytics/api/3.0/data/{reportId}`
+- `POST /api/1.0/adddata/{datasetId}` accepts one top-level record with `dimension1`, `dimension2`, and `dimension3`.
+- `POST /api/2.0/adddata/{datasetId}` and `POST /api/2.0/deletedata/{datasetId}` use the v3 `data` and `delete` payload shapes.
+- v3 uses localized `%currentDate%`; migrate date-sensitive writers to v4.
 
-## dataset index
-List of all datasets
-
-Endpoint
-* `GET /nextcloud/apps/analytics/api/3.0/datasets`
-
-## report index
-List of all reports
-
-Endpoint
-* `GET /nextcloud/apps/analytics/api/3.0/reports`
-
-## report detail
-Metadata of a report
-
-Endpoint
-* `GET /nextcloud/apps/analytics/api/3.0/report/{reportId}`
-
-# V4.0
-## data add
-Add one or many data records. All records need to be provided in a data array []
-**As of v4, %currentDate% will be parsed with the format Y-m-d. v3 is used for localized format**
-
-Endpoint
-* `POST /nextcloud/apps/analytics/api/4.0/data/{datasetId}/add`
-
-Format
-<pre><code>see V3</code></pre>
-
-
-***
-Example CURL:
-
-`curl -u user:password -d '{"data":[{"dimension1": "x", "dimension2": "x", "dimension3": "333,3"}]}' -X POST -H "Content-Type: application/json" http://***/nextcloud/apps/analytics/api/2.0/adddata/10
-`
-
-`curl -u user:password -X GET -H "Content-Type: application/json" https://***/nextcloud/apps/analytics/api/3.0/data/52`
-
-Example python:
-
-`user = 'user'
-passw = 'password'
-headers = {'Content-Type': 'application/json'}
-url = 'http://xxx/nextcloud/apps/analytics/api/1.0/adddata/' + '20'
-now = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
-payload = {"data":[{'dimension1': sensor, 'dimension2': now, 'value': value}]}
-r = requests.post(url, json=payload, headers=headers, auth=(user, passw))
-`
-
-***
-
-### Error Codes
-
-* UNKNOWN = 9001
-* MISSING_PARAM = 9002
-* NOT_FOUND = 9003
-* NOT_ALLOWED = 9004
+Errors use the standard response form with codes `9001` (unknown), `9002` (missing parameter), `9003` (not found or unauthorized), and `9004` (not allowed).

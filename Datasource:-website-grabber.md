@@ -1,28 +1,25 @@
-With the Regex html datasource, you can extract data from external web pages
+# Website grabber
 
-## Usecase
-- grab weather data
-- grab data from Amazon (see example)
+The HTML grabber retrieves a public web page and extracts rows with a PHP regular expression. Use an API or CSV/JSON source when one is available: page markup, consent screens, rate limits, and bot protection make scraping fragile.
 
-## Conditions
-- the website can not use any kind of login or browser detection logic
-- the regex is using `preg_match_all` in php
-- the pattern must be prototyped externally. DA can only execute the given content
-- use sides like https://regex101.com to develop the regex
-- the regex must include 2 groups with the titles (?<**value**>xxx) and (?<**dimension**>xxx)
-- the datasource is only available in advanced config with scheduling due to the required parameters
+## Requirements
 
-## Usage
-1. Report -> advanced config
-2. add "HTML Regex" Dataload
-3. maintain parameters
-4. testrun until the required parameters arrive
+- The Nextcloud server must be able to reach the URL.
+- The page must not require login or browser-specific challenges.
+- The regular expression must be valid for PHP `preg_match_all` and define named `dimension` and `value` groups.
 
-![](https://github.com/Rello/analytics/blob/master/screenshots/datasource%20regex.png?raw=true)
-### Example
-Grab the sales rank of a book from amazon<br>
-This will extract the number from the section "_Nr. 1 in Vietnamesisch lernen (Bücher)_"
+## Options
 
-url: `https://www.amazon.de/dp/3964433578`
+- **URL**
+- **Data series description** (optional)
+- **Regex**
+- **Limit** to cap returned rows
+- **Timestamp of data load** for stored snapshots
 
-regex: `/("> Nr. )(?<value>.*)( in)(.*)(hrsr_books'>)(?<dimension>Vietnamesisch lernen)/`
+Build and test the expression outside Analytics first, then use **Test run** before scheduling it. A minimal pattern shape is:
+
+```text
+/(?<dimension>label)\s*:\s*(?<value>[0-9.]+)/
+```
+
+Do not rely on the old Amazon examples: they are intentionally not maintained because Amazon markup and anti-bot behavior change frequently.

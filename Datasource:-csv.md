@@ -1,29 +1,18 @@
-With the local or external csv datasource, you can extract data from a comma separated file.<br>
-Attention: a numeric value is expected in the last column. If not available, add a "1"
+# CSV data source
 
-## Usecase
-- any public data
+CSV sources can read a URL or a file in Nextcloud Files. The final selected column is the numeric value; add a constant such as `1` when the input does not contain a numeric measure.
 
-## Conditions
-- File/url needs to be accessible by Nextcloud
-- Realtime or dataload
+## Options
 
-## Usage
-1. select report
-2. select csv datasource
-3. maintain parameters
-4. testrun until the required numbers arrive
+- **URL** for External CSV, or select a file for Local CSV
+- **Header row**: turn it off when the first row is data
+- **Ignore leading rows** for metadata before the CSV content
+- **Select columns**: use one-based column numbers, for example `1,2,4`; non-numeric entries create constant columns
 
-## Input Parameter:
-- URL or internal file link
-- selected columns (numbers for columns or strings for constants)
-- leading rows to ignore, e.g. in case of headers
+Use a source directly for real-time reports or configure it as a [data load](Automation-(load-&-delete)) for stored data. The Nextcloud server, not the browser, retrieves external URLs; see [local-network URL guidance](Data-source-reference#local-network-urls).
 
-### Example 1:
-Population data from github
-- URL: `https://raw.githubusercontent.com/Rello/analytics/master/sample_data/sample1.csv`
+## Example
 
-### Example 2:
-add a constant column at the front of the data
-- selected columns: `Income,1,2,4`
+The sample file is available at `https://raw.githubusercontent.com/Rello/analytics/master/sample_data/sample1.csv`.
 
+For a constant first column followed by columns 1, 2, and 4, use `Income,1,2,4`.

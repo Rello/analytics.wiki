@@ -1,7 +1,11 @@
-Besides classical user or link sharing, charts can be shared in a minimal version.
+# Sharing and embedding
 
-By this, only the chart is being generated.
+Reports and panoramas can be shared with users, groups, conversations, or public links. Configure sharing from the report’s **Sharing** section.
 
-It can be included in external websites via iFrames. For this, a sharing link needs to be activated and the domain, where the chart will be included, needs to be entered (for security reasons).
+Public links can be protected with a password and may grant read-only or editing access where the UI offers it. Treat every public link as externally reachable and remove it when it is no longer needed.
 
-![Bildschirmfoto 2022-03-26 um 16 15 08](https://user-images.githubusercontent.com/13385119/160245847-cf2b10cc-902a-46cc-9726-74e0deab69a1.png)
+## Embed a minimal chart
+
+For a public report link, enable the minimal-chart option and copy its embed URL. Analytics creates an `/apps/analytics/pm/<token>` URL intended for an iframe.
+
+Enter the exact website origin that will embed the chart in the share’s domain field. Analytics uses it as the Content Security Policy frame-ancestor allowlist; without it, browsers block the iframe. Use a specific trusted origin rather than a broad wildcard.

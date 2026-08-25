@@ -1,16 +1,17 @@
-Analysis functions are offered for most chart types. Available functions are available under the "Analysis" submenu.
-Functionality to be enhanced.
+# Analysis functions
 
+Open **Analysis** from a compatible report to work with the currently visible data series. These changes are visual only: they do not write data back to the dataset.
 
-![Bildschirmfoto 2021-04-30 um 21 56 35](https://user-images.githubusercontent.com/13385119/116747940-f01aaf00-a9fe-11eb-92e1-aba9969a5057.png)
+## Trend
 
-![Bildschirmfoto 2021-04-30 um 21 56 52](https://user-images.githubusercontent.com/13385119/116747972-fa3cad80-a9fe-11eb-9542-28ed17ba0650.png)
+**Trend** adds a dashed linear-regression line for each visible series. It uses the series order as the x-axis input and skips hidden series. It is a visual trend aid, not a forecast.
 
-### Trend
-![Bildschirmfoto 2021-04-30 um 21 57 04](https://user-images.githubusercontent.com/13385119/116747991-0163bb80-a9ff-11eb-8fa5-97f0235b23e3.png)
+## Aggregate values
 
-### Linear Regression
-coming soon
+**Aggregate values** adds a cumulative series. Each point is the sum of the preceding values and the current value.
 
-### Forecast
-coming soon
+## Disaggregate values
+
+**Disaggregate values** adds a series that shows the change between consecutive values.
+
+There is currently no separate Forecast action.

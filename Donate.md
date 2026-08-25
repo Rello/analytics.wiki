@@ -1,3 +1,5 @@
+# Donate
+
 **Do you like Analytics?**
 
 A little motivation will keep the ideas flowing and the releases growing :-)
@@ -11,4 +13,4 @@ A little motivation will keep the ideas flowing and the releases growing :-)
 `16nQD8sXX8jY2ThU6yiX6sViLTvcdMwLi6`
 
 ## PayPal
-<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRPFWLHYU7ZZN" target="_blank" title="Donate with PayPal"><img src="https://www.paypalobjects.com/webstatic/en_US/mktg/donations/donate_hand.png" alt="PayPal" width="275" height="167">
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRPFWLHYU7ZZN" target="_blank" title="Donate with PayPal"><img src="https://www.paypalobjects.com/webstatic/en_US/mktg/donations/donate_hand.png" alt="PayPal" width="275" height="167"></a>
