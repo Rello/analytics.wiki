@@ -10,6 +10,7 @@
 
 - [Data source reference](Data-source-reference)
 - [CSV](Datasource:-csv)
+- [Spreadsheet](Datasource:-spreadsheet)
 - [JSON](Datasource:-JSON)
 - [Website grabber](Datasource:-website-grabber)
 - [API](API)
