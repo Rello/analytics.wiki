@@ -27,6 +27,7 @@
 
 - [Filters, chart options, and drilldown](Filter,-chart-options-&-drilldown)
 - [Advanced chart options](Advanced-chart-options)
+- [Table options](Table-Options)
 - [Tables and calculated columns](Tables-and-calculated-columns)
 - [Analysis functions](Analysis-functions)
 - [Sharing](Sharing)
