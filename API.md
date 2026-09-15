@@ -30,6 +30,36 @@ Pass a `data` array. Every record needs `dimension1`, `dimension2`, and `value`,
 
 In v4, `%currentDate%` uses the ISO `Y-m-d` format. The endpoint creates or updates matching records.
 
+### Delete data with filters
+
+`POST /nextcloud/apps/analytics/api/4.0/data/{datasetId}/delete`
+
+Use a non-empty `filter` object to delete matching rows from an Internal Database dataset. A filter key may be `dimension1` or `dimension2`, or the matching dataset column label. Every filter condition contains an `option` and a string `value`; multiple conditions are combined with `AND`.
+
+```json
+{
+  "filter": {
+    "Date": {"option": "LT", "value": "%last 5 days%"},
+    "Host": {"option": "EQ", "value": "server-a"}
+  }
+}
+```
+
+Supported options are `EQ`, `GT`, `LT`, `IN`, `LIKE`, `NOTLIKE`, and `BETWEEN`. Dynamic date variables, including `%last 5 days%`, are resolved when the request is processed. Unknown columns and an empty filter are rejected, so the endpoint cannot delete every row accidentally.
+
+```sh
+curl --user 'user:app-password' \
+  --header 'Content-Type: application/json' \
+  --data '{"filter":{"dimension1":{"option":"LT","value":"%last 5 days%"},"dimension2":{"option":"EQ","value":"server-a"}}}' \
+  'https://cloud.example/apps/analytics/api/4.0/data/10/delete'
+```
+
+A successful response includes the number of deleted rows:
+
+```json
+{"success": true, "message": "Data deleted", "delete": 12}
+```
+
 ## v3 read and delete endpoints
 
 These endpoints remain available:
