@@ -31,6 +31,7 @@
 - [Tables and calculated columns](Tables-and-calculated-columns)
 - [Analysis functions](Analysis-functions)
 - [Sharing](Sharing)
+- [Smart Picker and report previews](Smart-Picker-and-report-previews)
 - [Export and import reports](Export-Import-reports)
 
 ### Administration and development
