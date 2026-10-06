@@ -80,7 +80,7 @@ Each calculated measure also has **Include**, sorting, and **Remove** controls. 
 
 ### Move existing table calculations
 
-If compatible calculations already exist in [Table options](Table-Options), the dialog offers **Move table calculations to report**. This imports them into the draft so they can supply both the chart and table. Select **Apply** to complete the move.
+If compatible calculations already exist in [Table options](Table-Options), the dialog offers **Move table calculations to report**. This imports them into the draft so they can supply both the chart and table. Select **OK** to apply the draft and complete the move.
 
 Pivot, threshold-based, and unsupported table calculations remain in Table options. Moving a compatible calculation changes it from a table-layout calculation to a shared report measure; check its result with the preview, especially when inputs contain text or missing values.
 
@@ -88,7 +88,7 @@ Pivot, threshold-based, and unsupported table calculations remain in Table optio
 
 Select **Preview result** in **Data preview** to fetch the draft result without changing the report. The preview shows up to ten result rows and uses the current filters. Save a new report before requesting a preview.
 
-**Apply** uses the draft in the current report and closes the dialog. Use the report save action to persist the configuration. **Cancel** discards the dialog draft, including calculation imports; a preview does not save changes.
+**OK** applies the draft in the current report and closes the dialog. Use the report save action to persist the configuration. **Cancel** discards the dialog draft, including calculation imports; a preview does not save changes.
 
 ## Combinations and limits
 
