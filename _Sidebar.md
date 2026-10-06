@@ -26,6 +26,7 @@
 ### Explore and share
 
 - [Filters, chart options, and drilldown](Filter,-chart-options-&-drilldown)
+- [Column selection](Column-selection)
 - [Advanced chart options](Advanced-chart-options)
 - [Table options](Table-Options)
 - [Tables and calculated columns](Tables-and-calculated-columns)

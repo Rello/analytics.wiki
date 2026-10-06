@@ -25,6 +25,8 @@ Add a PHP date format in parentheses when needed: `%current month% (m/Y)`, `%cur
 
 Hide a dimension to aggregate key figures over it. The report also provides Top N, time grouping, and column selection where they apply. See [Tables and calculated columns](Tables-and-calculated-columns) for table-specific layouts.
 
+See [Column selection](Column-selection) for the Columns dialog, including shared calculated measures, aggregation methods, sorting priorities, and result previews.
+
 ## Series and chart options
 
 Choose the primary or secondary axis, chart type, color, and visibility per series. Use [Advanced chart options](Advanced-chart-options) only for settings not exposed by the interface.
