@@ -12,7 +12,6 @@
 - [CSV](Datasource:-csv)
 - [Spreadsheet](https://github.com/Rello/analytics/wiki/Datasource-Spreadsheet)
 - [JSON](https://github.com/Rello/analytics/wiki/Datasource:-JSON)
-  - [Select JSON data](https://github.com/Rello/analytics/wiki/Datasource:-JSON#select-data-visually)
 - [Website grabber](Datasource:-website-grabber)
 - [API](API)
 - [Register a datasource](Register-own-datasource)
