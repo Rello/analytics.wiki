@@ -2,7 +2,7 @@
 
 See the [Data source reference](Data-source-reference) for a current table of built-in sources, IDs, and common options.
 
-Analytics includes External and Local CSV/JSON, Local Spreadsheet, GitHub, and HTML grabber sources. The Internal Database type is the storage target for manually entered data, API writes, and data loads; it is not an external reader.
+Analytics includes External and Local CSV/[JSON](https://github.com/Rello/analytics/wiki/Datasource:-JSON), Local Spreadsheet, GitHub, and HTML grabber sources. The Internal Database type is the storage target for manually entered data, API writes, and data loads; it is not an external reader.
 
 Registered sources are provided by other Nextcloud apps. Their displayed ID is `99` followed by the extension’s `getId()` value.
 
