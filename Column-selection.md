@@ -56,7 +56,7 @@ Formulas support numeric constants, `+`, `-`, `*`, `/`, parentheses, and negativ
 ([Revenue] - [Cost]) / [Revenue] * 100
 ```
 
-Shared measure formulas support arithmetic only. Functions such as `ROUND()` are available in table-specific formulas, but cannot be used here. Missing or nonnumeric inputs and division by zero produce blank results.
+Shared measure formulas also support assigning numeric weights to values with `LOOKUP()`; see [Weighting](#weighting). Functions such as `ROUND()` are available in table-specific formulas, but cannot be used here. Missing or nonnumeric inputs and division by zero produce blank results.
 
 Use **Calculation timing** to choose when the formula runs:
 
@@ -77,6 +77,49 @@ Use the second option when you want the group's total revenue divided by its tot
 Calculated measures can reference other named calculated measures. A calculation performed for each source row can only depend on other calculations with that timing. Circular references are invalid. An after-aggregation formula cannot reference an excluded dimension when aggregation is enabled.
 
 Each calculated measure also has **Include**, sorting, and **Remove** controls. Excluding it hides its output while keeping it available to other formulas. Removing it deletes the calculation from the draft; update any formulas that reference it before applying.
+
+### Weighting
+
+Assign weights when different categories should contribute differently to a result, such as sales weighted by customer segment or points awarded by article tier. This feature is available in the upcoming release.
+
+1. Select **Add calculated measure** and name it **Weight**.
+2. Enter a formula that assigns a number to each category. Insert your source column using its column button:
+
+   ```text
+   LOOKUP([Segment], 'Government', 3, 'Enterprise', 2, 'Channel Partners', 1, 1)
+   ```
+
+   This assigns Government a weight of 3, Enterprise 2, and Channel Partners 1. The final number is the fallback for any other or missing value.
+3. Choose **For each source row**. To use the weight in another calculation without summing the weights themselves, choose **None (original values)** as its aggregation.
+4. Add another measure named **Weighted sales**, with formula `[€] * [Weight]` (replace `[€]` with your sales column). Choose **For each source row** and **Sum**.
+5. Preview the result, select **OK**, and save the report.
+
+| Segment | Sales | Weight | Weighted sales |
+| --- | ---: | ---: | ---: |
+| Government | 269,035 | 3 | 807,105 |
+| Enterprise | 400,156 | 2 | 800,312 |
+| Channel Partners | 221,976 | 1 | 221,976 |
+
+**None (original values)** preserves weights as grouping values. If you want one total across categories with different weights, set the Weight aggregation to **Sum** and clear its **Include** checkbox, then exclude the category dimension. Weighted sales is still calculated from each original row before being summed.
+
+For article scoring, use a single measure named **Points**:
+
+```text
+LOOKUP([Tier], 'T1', 3, 'T2', 2, 'T3', 1, 0)
+```
+
+Choose **For each source row** and **Sum** to total the points. Exclude Tier and any article-specific dimensions when you want a combined total.
+
+#### Formula details
+
+The syntax is `LOOKUP(column, value, weight, ..., fallback)`. Supply one or more value/weight pairs and a final fallback.
+
+- Text values go in single quotes. Matching is exact and case-sensitive, including spaces.
+- Write an apostrophe as two single quotes, for example `'Editor''s choice'`.
+- The first matching pair wins. Unmatched or missing values use the fallback.
+- Weights and the fallback can be numbers or numeric expressions.
+- Column names in square brackets must refer to your report's actual columns.
+- Disable **Top N** and **Time aggregation** before using calculated measures.
 
 ### Move existing table calculations
 
